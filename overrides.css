@@ -165,3 +165,5 @@ body { background: #fff4f2; }
 .social-button { width: 100%; min-height: 41px; margin-top: 12px; border-radius: 13px; font-size: .8rem; }
 @keyframes mapPulse { 50% { filter: brightness(1.06); transform: scale(1.04); } }
 @media (prefers-reduced-motion: reduce) { .summit-stage.is-current .summit-node { animation: none; } }
+
+/* 已恢复为原版欢迎页视觉。 */
