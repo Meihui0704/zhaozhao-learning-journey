@@ -104,7 +104,7 @@ body { background: #fff4f2; }
   .dev-switch { font-size: .61rem; padding: 5px 6px; }
 }
 
-/* 宽屏打开时以一台手机的比例呈现；真实手机上仍然是全屏页面。 */
+/* 宽屏打开时以一台手机的比例呈现；真实手机上仍然是全屏页面（公开演示版）。 */
 @media (min-width: 620px) {
   body {
     min-height: 100dvh;
