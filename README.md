@@ -4,7 +4,7 @@
 
 ## 在线体验
 
-部署完成后会在此补充公开演示链接。
+公开演示：[点击体验](https://meihui0704.github.io/zhaozhao-learning-journey/)
 
 ## 本地运行
 
