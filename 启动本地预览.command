@@ -1,4 +1,3 @@
-sed: --: No such file or directory
 #!/bin/zsh
 
 cd "$(dirname "$0")"
